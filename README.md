@@ -26,7 +26,7 @@ user's rules.
 > reveal monitoring · auto-buy rules     > 650+ automated tests
 ```
 
-→ **[How it works](https://github.com/lumecather/quacktool)** · **[Try it free](https://quacktool.com)**
+→ **[Try it free](https://quacktool.com)**
 
 ---
 
